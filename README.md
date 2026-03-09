@@ -156,26 +156,16 @@ This architecture can be extended for:
 
 ---
 
-# 📌 Short Description
-
-A lightweight analytics dashboard built with FastAPI, Jinja templates, and Highcharts to demonstrate how a Python backend can power interactive visualizations through simple APIs.
-
----
-
-# 🏷 Tags
-
-fastapi dashboard analytics python visualization highcharts
-
----
-
 # 👤 Author
 
 **Sachin Arora**
-Python Engineer • Product Engineering Manager
+
+
 
 📍 Noida, India
 
 📧 Email: sachnaror@gmail.com
+
 📞 Phone: +91 9560330483
 
 🌐 Website:
@@ -184,6 +174,4 @@ https://about.me/sachin-arora
 💻 GitHub:
 https://github.com/sachinarora
 
----
 
-If you found this project useful, feel free to ⭐ the repository.
